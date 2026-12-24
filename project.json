@@ -19,6 +19,22 @@
       "value": "hands"
      },
      {
+      "label": "Skeleton hand",
+      "value": "skeleton"
+     },
+     {
+      "label": "Dark claw",
+      "value": "monster"
+     },
+     {
+      "label": "Painted hands",
+      "value": "cross"
+     },
+     {
+      "label": "Wings",
+      "value": "wings"
+     },
+     {
       "label": "Custom image or video",
       "value": "custom"
      }

@@ -29,6 +29,25 @@ A web wallpaper for Wallpaper Engine: the icons of your running programs spin in
 | ![Orbit mode](docs/mode-orbit.gif) | ![Last used mode](docs/mode-last.gif) |
 | All icons circle around the middle | Only the program you used last |
 
+## Backgrounds
+
+Select one under *Background* in the wallpaper settings, or use your own image or video.
+
+### Creation
+![Creation](docs/background-hands.jpg)
+
+### Skeleton hand
+![Skeleton hand](docs/background-skeleton.jpg)
+
+### Dark claw
+![Dark claw](docs/background-monster.jpg)
+
+### Painted hands
+![Painted hands](docs/background-cross.jpg)
+
+### Wings
+![Wings](docs/background-wings.jpg)
+
 ## Requirements
 - Windows 10 (1809 or newer) or Windows 11
 - [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/) on Steam
