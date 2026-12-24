@@ -1,0 +1,279 @@
+{
+ "contentrating": "Everyone",
+ "description": "3D spinning icons of your running programs, with clock and now playing display.\nProgram detection is optional and needs a separate script. Without it, a default icon is shown.",
+ "file": "index.html",
+ "general": {
+  "properties": {
+   "allapps": {
+    "index": 12,
+    "order": 112,
+    "text": "Show all programs (including unknown)",
+    "type": "bool",
+    "value": true
+   },
+   "background": {
+    "index": 0,
+    "options": [
+     {
+      "label": "Creation",
+      "value": "hands"
+     },
+     {
+      "label": "Custom image or video",
+      "value": "custom"
+     }
+    ],
+    "order": 100,
+    "text": "Background",
+    "type": "combo",
+    "value": "hands"
+   },
+   "clockpos": {
+    "index": 17,
+    "options": [
+     {
+      "label": "Left",
+      "value": "left"
+     },
+     {
+      "label": "Center",
+      "value": "center"
+     },
+     {
+      "label": "Right",
+      "value": "right"
+     }
+    ],
+    "order": 117,
+    "text": "Clock position",
+    "type": "combo",
+    "value": "center"
+   },
+   "clockshow": {
+    "index": 16,
+    "order": 116,
+    "text": "Show clock and date",
+    "type": "bool",
+    "value": true
+   },
+   "customimage": {
+    "condition": "background.value == 'custom'",
+    "index": 1,
+    "order": 101,
+    "text": "Custom image",
+    "type": "file",
+    "value": ""
+   },
+   "customvideo": {
+    "condition": "background.value == 'custom'",
+    "fileType": "video",
+    "index": 2,
+    "order": 102,
+    "text": "Custom video (takes priority)",
+    "type": "file",
+    "value": ""
+   },
+   "cycleseconds": {
+    "index": 5,
+    "max": 30,
+    "min": 2,
+    "order": 105,
+    "text": "Switch interval (seconds)",
+    "type": "slider",
+    "value": 5
+   },
+   "demo": {
+    "index": 11,
+    "order": 111,
+    "text": "Test mode (sample icons)",
+    "type": "bool",
+    "value": false
+   },
+   "float": {
+    "index": 10,
+    "order": 110,
+    "text": "Floating",
+    "type": "bool",
+    "value": true
+   },
+   "iconsize": {
+    "index": 6,
+    "max": 180,
+    "min": 40,
+    "order": 106,
+    "text": "Icon size (%)",
+    "type": "slider",
+    "value": 100
+   },
+   "idle": {
+    "index": 4,
+    "options": [
+     {
+      "label": "Default icon",
+      "value": "claude"
+     },
+     {
+      "label": "Original object of the image",
+      "value": "original"
+     },
+     {
+      "label": "Nothing",
+      "value": "none"
+     }
+    ],
+    "order": 104,
+    "text": "When nothing is running",
+    "type": "combo",
+    "value": "claude"
+   },
+   "maxicons": {
+    "index": 8,
+    "max": 10,
+    "min": 1,
+    "order": 108,
+    "text": "Maximum number of icons",
+    "type": "slider",
+    "value": 6
+   },
+   "mode": {
+    "index": 3,
+    "options": [
+     {
+      "label": "Combination",
+      "value": "combo"
+     },
+     {
+      "label": "Cycle",
+      "value": "cycle"
+     },
+     {
+      "label": "Orbit",
+      "value": "orbit"
+     },
+     {
+      "label": "Last used",
+      "value": "last"
+     }
+    ],
+    "order": 103,
+    "text": "Display mode",
+    "type": "combo",
+    "value": "combo"
+   },
+   "musicpos": {
+    "index": 19,
+    "options": [
+     {
+      "label": "Left",
+      "value": "left"
+     },
+     {
+      "label": "Center",
+      "value": "center"
+     },
+     {
+      "label": "Right",
+      "value": "right"
+     }
+    ],
+    "order": 119,
+    "text": "Now playing position",
+    "type": "combo",
+    "value": "center"
+   },
+   "musicshow": {
+    "index": 18,
+    "order": 118,
+    "text": "Show now playing",
+    "type": "bool",
+    "value": true
+   },
+   "posx": {
+    "index": 14,
+    "max": 50,
+    "min": -50,
+    "order": 114,
+    "text": "Icon left / right",
+    "type": "slider",
+    "value": 0
+   },
+   "posy": {
+    "index": 15,
+    "max": 50,
+    "min": -50,
+    "order": 115,
+    "text": "Icon down / up",
+    "type": "slider",
+    "value": 0
+   },
+   "schemecolor": {
+    "order": 0,
+    "text": "ui_browse_properties_scheme_color",
+    "type": "color",
+    "value": "0 0 0"
+   },
+   "shine": {
+    "index": 9,
+    "max": 200,
+    "min": 0,
+    "order": 109,
+    "text": "Shine",
+    "type": "slider",
+    "value": 100
+   },
+   "spinspeed": {
+    "index": 7,
+    "max": 60,
+    "min": 0,
+    "order": 107,
+    "text": "Icon spin speed",
+    "type": "slider",
+    "value": 12
+   },
+   "taskbaronly": {
+    "index": 13,
+    "order": 113,
+    "text": "Only programs in the taskbar",
+    "type": "bool",
+    "value": true
+   },
+   "textfont": {
+    "index": 20,
+    "options": [
+     {
+      "label": "Elegant",
+      "value": "wElegant"
+     },
+     {
+      "label": "Modern",
+      "value": "wModern"
+     },
+     {
+      "label": "Classic",
+      "value": "wClassic"
+     },
+     {
+      "label": "Mono",
+      "value": "wMono"
+     }
+    ],
+    "order": 120,
+    "text": "Font",
+    "type": "combo",
+    "value": "wElegant"
+   }
+  },
+  "supportsaudioprocessing": true
+ },
+ "preview": "preview.jpg",
+ "ratingsex": "none",
+ "ratingviolence": "none",
+ "snapshotformat": -1,
+ "snapshotoverlay": "",
+ "tags": [
+  "Unspecified"
+ ],
+ "title": "Creation - Spinning Icons",
+ "type": "web",
+ "version": 0
+}
