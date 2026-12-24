@@ -73,7 +73,46 @@ Without the detection the wallpaper still works and shows a default icon.
 2. Delete the wallpaper folder.
 
 ## Settings
-Select the wallpaper in Wallpaper Engine and change the options in the right panel. For *now playing*, media integration must be enabled in the Wallpaper Engine settings (on by default).
+Select the wallpaper in Wallpaper Engine and change the options in the right panel.
+
+### Background
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Background | Creation, Skeleton hand, Dark claw, Painted hands, Wings, Custom image or video | Creation | Choose the artwork or use your own |
+| Custom image | File | none | Your own picture (only with *Custom*) |
+| Custom video (takes priority) | File | none | Your own video, used instead of the picture (only with *Custom*) |
+
+### Icons
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Display mode | Combination, Cycle, Orbit, Last used | Combination | How several programs are shown |
+| Switch interval (seconds) | 2 to 30 | 5 | Time per icon in *Cycle* mode |
+| Maximum number of icons | 1 to 10 | 6 | Limit for icons shown in *Combination* and *Orbit* |
+| Icon size (%) | 40 to 180 | 100 | Size of the icons in percent |
+| Icon spin speed | 0 to 60 | 12 | Rotations per minute, 0 stops the icons |
+| Shine | 0 to 200 | 100 | Strength of the reflections |
+| Floating | On / Off | On | Gentle up and down movement |
+| Icon left / right | -50 to 50 | 0 | Move the icons horizontally |
+| Icon down / up | -50 to 50 | 0 | Move the icons vertically |
+
+### Programs
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| When nothing is running | Default icon, Original object of the image, Nothing | Default icon | What appears if no program is detected |
+| Show all programs (including unknown) | On / Off | On | Also show programs without a built-in icon |
+| Only programs in the taskbar | On / Off | On | Hide background and tray programs |
+| Test mode (sample icons) | On / Off | Off | Shows sample icons without the detection |
+
+### Clock and now playing
+| Setting | Options | Default | What it does |
+|---|---|---|---|
+| Show clock and date | On / Off | On | Clock and date on or off |
+| Clock position | Left, Center, Right | Center | Position of clock and date |
+| Show now playing | On / Off | On | Track, artist and audio bars on or off |
+| Now playing position | Left, Center, Right | Center | Position of the now playing display |
+| Font | Elegant, Modern, Classic, Mono | Elegant | Font of clock and track title |
+
+For *now playing*, media integration must be enabled in the Wallpaper Engine settings (on by default).
 
 ## Privacy
 The detection writes the names and icons of your running programs to `state.js` and `icons.js` inside the wallpaper folder. The scripts send nothing over the network. Do not share these two files after running the detection.
